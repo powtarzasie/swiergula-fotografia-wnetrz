@@ -1,0 +1,5 @@
+# Mariusz Świergula Fotografia — wydanie demonstracyjne
+# Po podpięciu docelowej domeny warto dodać wpis Sitemap.
+User-agent: *
+Allow: /
+Disallow: /og
